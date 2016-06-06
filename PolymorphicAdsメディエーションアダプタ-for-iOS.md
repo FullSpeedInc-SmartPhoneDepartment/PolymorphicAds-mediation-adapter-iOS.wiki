@@ -130,3 +130,8 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
         </array>
     </key>
 ```
+
+####動画ダウンロードに関して
+
+広告表示の際にネットワークや動画ファイルの容量によってはダウンロードが終了していないため、広告が表示されない場合があります。
+こちらの実装方法を参考にして頂き、表示までの時間的余裕の確保と再生準備の判定を行うようにしてください。
