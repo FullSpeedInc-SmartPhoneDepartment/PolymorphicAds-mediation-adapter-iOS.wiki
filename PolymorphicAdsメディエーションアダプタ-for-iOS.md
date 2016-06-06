@@ -88,7 +88,7 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
 
 ####ATS(App Transport Security)について
 
-メディエーション先アドネットワークのATS対応状況が異なるため、現時点（2016/06/06）ではATSを無効または無効にした上でATS要件を満たした通信に対して有効とすることを推奨しております。info.plistに以下のいずれかの設定を定義してください。
+メディエーション先アドネットワークのATS対応状況が異なるため、現時点（2016/06/06）ではATSを無効、または、無効にした上でATS要件を満たした通信に対して有効とすることを推奨しております。info.plistに以下のいずれかの設定を定義してください。
 
 （方法1）ATSを完全に無効にする
 ```objective-c
