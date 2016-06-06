@@ -84,6 +84,27 @@ PolymorphicAdsは以下の手順でも導入できます。
 
 https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
 
+###テストモードの設定方法
+
+```objective-c
+    // AppDelegate.m - didFinishLaunchingWithOptions
+    [FSAdOption testModeEnable:YES];
+```
+
+`YES` を`NO`にすることでテストモードを解除可能です。  
+App Storeにリリースする際には、必ずテストモードを解除してください。
+
+###メインウィンドウ設定
+
+SDKバージョン1.2.0より、アプリのメインウィンドウをあらかじめSDKにセットしておくオプションが追加されました。
+ウィンドウの重ね合わせを行っているアプリにおいて、特に動画再生後などにエンドカードの表示や呼び出し元ビューでのdelegateのキャッチがうまくいかないとき、あらかじめこちらのメソッドに呼び出し元のウィンドウオブジェクトをセットおくと解決する場合があります。
+
+上記のケースに該当しなくても、あらかじめウィンドウをセットしておくことをおすすめします。
+
+```objective-c
+    // AppDelegate.m - didFinishLaunchingWithOptions
+    [FSAdOption setMainKeyWindow:self.window];
+```
 
 ###ご注意
 
