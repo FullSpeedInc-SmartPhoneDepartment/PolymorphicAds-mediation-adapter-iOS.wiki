@@ -73,7 +73,7 @@ PolymorphicAdsは以下の手順でも導入できます。
 #####各SDKサポートバージョン（2016/06/06時点）
 
 * PolymorphicAds SDK 1.2.0以上
-* AdColony SDK 2.6.0以上
+* AdColony SDK 2.5.0以上
 * UnityAds SDK 1.4.2以上
 * AppLovin SDK 3.3.1以上
 
