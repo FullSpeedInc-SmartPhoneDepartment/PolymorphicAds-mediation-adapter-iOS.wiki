@@ -68,7 +68,7 @@ PolymorphicAdsは以下の手順でも導入できます。
 * [cocoaPodsによる追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/cocoaPods%E3%82%92%E4
 %BD%BF%E7%94%A8%E3%81%97%E3%81%A6%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
 
-すでに導入いただいている場合、以下の検証済みバージョンをご確認頂き、できるだけ最新バージョンをご使用ください。
+すでに導入いただいている場合、以下の検証済みバージョンをご確認頂き、できるだけ新しいバージョンをご使用ください。
 
 #####各SDKサポートバージョン（2016/06/06時点）
 
