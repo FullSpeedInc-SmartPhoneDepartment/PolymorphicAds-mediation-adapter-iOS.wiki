@@ -74,7 +74,7 @@ PolymorphicAdsは以下の手順でも導入できます。
 
 * PolymorphicAds SDK 1.2.0以上
 * AdColony SDK 2.6.0以上
-* UnityAds SDK 1.5.6以上
+* UnityAds SDK 1.5.0以上
 * AppLovin SDK 3.3.1以上
 
 ####メディエーションアダプタの導入
