@@ -84,10 +84,11 @@ PolymorphicAdsは以下の手順でも導入できます。
 https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
 
 
-####ご注意
+###ご注意
 
-* ATS
-メディエーション先アドネットワークのATS対応状況が異なるため、現時点（2016/06/06）ではATSを無効または無効にした上でATS要件を満たした通信に対して有効とすることを推奨しております。
+####ATS(App Transport Security)について
+
+メディエーション先アドネットワークのATS対応状況が異なるため、現時点（2016/06/06）ではATSを無効または無効にした上でATS要件を満たした通信に対して有効とすることを推奨しております。info.plistに以下のいずれかの設定を定義してください。
 
 （方法1）ATSを完全に無効にする
 ```objective-c
@@ -113,4 +114,19 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
             </dict>
         </dict>
     </dict>
+```
+
+####deep-link対応
+
+広告によってはdeep-linkを使用するものがあります。その場合、以下の設定がされていないと正しく表示されません。info.plistに以下の設定を定義してください。
+
+```objective-c
+    <key>LSApplicationQueriesSchemes</key>
+        <array>
+            <string>fb</string>
+            <string>instagram</string>
+            <string>tumblr</string>
+            <string>twitter</string>
+        </array>
+    </key>
 ```
