@@ -1,0 +1,116 @@
+※動画メディエーションはSDKバージョン1.2.0からの対応となります。リリースまでしばらくお待ち下さい。
+
+### 動画メディエーション概要
+
+SDKバージョン1.2.0以降、「動画リワード」の広告ユニットにおいて他アドネットワークとのメディエーションが可能となります。
+
+メディエーション先アドネットワーク
+* AdColony
+* AppLovin
+* UnityAds
+
+PolymorphicAdsはメディエーション先を自動的に判断し、より効果の高いネットワークの広告を配信します。
+メディエーション先の設定に関して、アプリ側での制御およびPolymorphicAdsの管理画面での操作は必要ありません。
+
+##### 対応環境
+
+<pre>
+iOS 8.0 以上
+（iOS 7系での動作時は、メディエーションが行われずにPolymorphicAdsの広告が表示されるため、アプリ側での制御は特に必要ありません。）
+</pre>
+
+##### 前提
+
+メディエーションを行う場合、各アドネットワークが提供しているSDKおよびそれらが依存するライブラリを追加しておく必要があります。
+各社のドキュメントによる依存ライブラリは以下の通りです。（2016/06/06時点）
+
+<pre>
+AdSupport.framework
+AudioToolbox.framework
+AVFoundation.framework
+CoreGraphics.framework
+CoreMedia.framework
+CoreTelephony.framework
+EventKit.framework
+EventKitUI.framework
+MediaPlayer.framework
+MessageUI.framework
+QuartzCore.framework
+CoreLocation.framework
+StoreKit.framework
+WebKit.framework
+UIKit.framework
+</pre>
+
+##### 事前準備
+
+* 広告枠の設定
+<pre>
+管理画面からメディア登録/広告枠の作成を行い、"ユニットid"を取得ください。
+(https://www.polymorphicads.jp/media/login)
+※メディアのご登録には弊社にて登録審査を実施させて頂きます。
+　　(3営業日以内に審査が完了しない場合は、大変お手数ですがお問い合わせください。）
+※メディエーションが可能な広告フォーマットは「動画リワード」のみとなります。
+</pre>
+
+###導入手順
+
+####各社SDKの取得
+
+以下リポジトリの"adnetwork"に格納されています。
+
+https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
+
+PolymorphicAdsは以下の手順でも導入できます。
+
+[手動による追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
+
+[cocoaPodsによる追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/cocoaPods%E3%82%92%E4
+%BD%BF%E7%94%A8%E3%81%97%E3%81%A6%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
+
+すでに導入いただいている場合、以下の検証済みバージョンをご確認頂き、できるだけ最新バージョンをご使用ください。
+
+#####各SDKサポートバージョン（2016/06/06時点）
+
+* PolymorphicAds SDK 1.2.0以上
+* AdColony SDK 2.6.0以上
+* UnityAds SDK 1.5.6以上
+* AppLovin SDK 3.3.1以上
+
+####メディエーションアダプタの導入
+
+以下のURLから"libFSAdNetworkAdapter.a"をダウンロードし、プロジェクトに追加してください。
+
+https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
+
+
+####ご注意
+
+* ATS
+メディエーション先アドネットワークのATS対応状況が異なるため、現時点（2016/06/06）ではATSを無効または無効にした上でATS要件を満たした通信に対して有効とすることを推奨しております。
+
+（方法1）ATSを完全に無効にする
+```objective-c
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+```
+
+（方法2）ATSを無効にした上で有効にするドメインを指定する
+```objective-c
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>yourdomain.com</key>
+            <dict>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
+```
