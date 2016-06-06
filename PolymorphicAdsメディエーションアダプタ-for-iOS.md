@@ -64,9 +64,8 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
 
 PolymorphicAdsは以下の手順でも導入できます。
 
-[手動による追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
-
-[cocoaPodsによる追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/cocoaPods%E3%82%92%E4
+* [手動による追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
+* [cocoaPodsによる追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/cocoaPods%E3%82%92%E4
 %BD%BF%E7%94%A8%E3%81%97%E3%81%A6%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
 
 すでに導入いただいている場合、以下の検証済みバージョンをご確認頂き、できるだけ最新バージョンをご使用ください。
