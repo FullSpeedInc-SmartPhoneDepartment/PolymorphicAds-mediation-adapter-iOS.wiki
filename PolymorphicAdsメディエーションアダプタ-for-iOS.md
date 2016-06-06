@@ -40,6 +40,7 @@ CoreLocation.framework
 StoreKit.framework
 WebKit.framework
 UIKit.framework
+Social.framework
 </pre>
 
 ##### 事前準備
