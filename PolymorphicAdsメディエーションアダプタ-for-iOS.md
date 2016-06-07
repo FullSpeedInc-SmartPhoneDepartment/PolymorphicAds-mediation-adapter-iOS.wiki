@@ -64,6 +64,13 @@ Social.framework
 
 https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
 
+格納されているSDKバージョン
+* PolymorphicAds SDK 1.2.0
+* AdColony SDK 2.6.1
+* UnityAds SDK 1.5.6
+* AppLovin SDK 3.3.1
+
+
 #####プロジェクトへの追加
 
 上記URLをダウンロードし、adnetworkディレクトリにある各社SDKをXCODEプロジェクトに追加します。
