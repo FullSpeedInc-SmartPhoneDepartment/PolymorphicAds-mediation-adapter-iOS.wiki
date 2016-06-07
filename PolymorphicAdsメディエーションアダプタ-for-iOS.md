@@ -99,17 +99,17 @@ App Storeにリリースする際には、必ずテストモードを解除し�
 
 [実装方法を参照してください](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS/wiki/%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95)
 
-###メインウィンドウ設定
+###ご注意
 
-SDKバージョン1.2.0より、アプリのメインウィンドウをあらかじめSDKにセットしておくオプションが追加されました。
+####メインウィンドウ設定
+
+PolymorphicAds SDKバージョン1.2.0より、アプリのメインウィンドウをあらかじめセットしておくオプションが追加されました。
 ウィンドウの重ね合わせを行っているアプリにおいて、特に動画再生後などにエンドカードの表示や呼び出し元ビューでのdelegateのキャッチがうまくいかないとき、あらかじめこちらのメソッドに呼び出し元のウィンドウオブジェクトをセットおくと解決する場合があります。
 
 ```objective-c
     // AppDelegate.m - didFinishLaunchingWithOptions
     [FSAdOption setMainKeyWindow:self.window];
 ```
-
-###ご注意
 
 ####ATS(App Transport Security)について
 
