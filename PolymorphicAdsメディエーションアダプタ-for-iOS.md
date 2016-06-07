@@ -85,16 +85,6 @@ PolymorphicAdsは以下の手順でも導入できます。
 
 https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
 
-###テストモードの設定方法
-
-```objective-c
-    // AppDelegate.m - didFinishLaunchingWithOptions
-    [FSAdOption testModeEnable:YES];
-```
-
-`YES` を`NO`にすることでテストモードを解除可能です。  
-App Storeにリリースする際には、必ずテストモードを解除してください。
-
 ####広告の表示
 
 [実装方法を参照してください](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS/wiki/%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95)
@@ -103,8 +93,9 @@ App Storeにリリースする際には、必ずテストモードを解除し�
 
 ####動画広告の表示に関して
 
+* テストモードでの実行時はメディエーションは行われず、PolymorphicAdsのテスト広告が表示されます。
+* メディエーションの開始はアプリのリリースが確認後となります。アプリをリリース後、メディエーションができるようになるまで1〜数営業日かかる場合がございます。
 * ネットワーク環境によっては動画の再生準備が完了するまで時間がかかることがあります。
-* アプリをリリース後、メディエーションができるようになるまで数日間いただく場合がございます。
 
 ####メインウィンドウ設定
 
