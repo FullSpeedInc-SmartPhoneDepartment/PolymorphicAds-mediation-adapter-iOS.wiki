@@ -14,10 +14,8 @@ PolymorphicAdsはメディエーション先を自動的に判断し、より効
 
 ##### 対応環境
 
-<pre>
-iOS 8.0 以上
-（iOS 7系での動作時は、メディエーションが行われずにPolymorphicAdsの広告が表示されるため、アプリ側での制御は特に必要ありません。）
-</pre>
+**iOS 8.0 以上**
+（iOS 7系での動作時は、メディエーションが行われずにPolymorphicAdsの広告が表示されるため、アプリ側での制御は特に必要ありません）
 
 ##### 前提
 
@@ -58,7 +56,8 @@ Social.framework
 
 ####各社SDKの取得
 
-以下リポジトリの"adnetwork"に格納されています。
+すでにSDKをお使いの方は下記のサポートバージョンをご確認ください。サポート範囲のSDKは入れ替える必要はありません。
+メディエーション先アドネットワークのSDKはそれぞれのダウンロードページまたは以下リポジトリの"adnetwork"にも格納されています。
 
 https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
 
