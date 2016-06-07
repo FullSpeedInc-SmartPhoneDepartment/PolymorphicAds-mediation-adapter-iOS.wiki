@@ -51,6 +51,8 @@ Social.framework
 ※メディエーションが可能な広告フォーマットは「動画リワード」のみとなります。
 </pre>
 
+---
+
 ###導入手順
 
 ####各社SDKの取得
@@ -61,6 +63,10 @@ Social.framework
 メディエーション先アドネットワークのSDKはそれぞれのダウンロードページまたは以下リポジトリの"adnetwork"にも格納されています。
 
 https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
+
+#####プロジェクトへの追加
+
+上記URLをダウンロードし、adnetworkディレクトリにある各社SDKをXCODEプロジェクトに追加します。
 
 PolymorphicAdsは以下の手順でも導入できます。
 
@@ -86,6 +92,8 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
 ####広告の表示
 
 [実装方法を参照してください](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS/wiki/%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95)
+
+---
 
 ###ご注意
 
@@ -154,6 +162,8 @@ PolymorphicAds SDKバージョン1.2.0より、アプリのメインウィンド
 
 広告表示の際にネットワークや動画ファイルの容量によってはダウンロードが終了していないため、広告が表示されない場合があります。
 こちらの実装方法を参考にして頂き、表示までの時間的余裕の確保と再生準備の判定を行うようにしてください。
+
+---
 
 ### お問い合わせ
 メディエーションに関してご不明な点などがあればお問い合わせフォームよりご連絡ください。
