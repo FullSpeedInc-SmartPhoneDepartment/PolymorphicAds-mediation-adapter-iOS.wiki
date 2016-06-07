@@ -5,6 +5,7 @@
 PolymorphicAds SDKバージョン1.2.0以降、「動画リワード」の広告ユニットにおいて、PolymorphicAdsに加え他アドネットワークとのメディエーションが可能となります。
 
 メディエーション先アドネットワーク
+* (PolymorphicAds)
 * AdColony
 * AppLovin
 * UnityAds
