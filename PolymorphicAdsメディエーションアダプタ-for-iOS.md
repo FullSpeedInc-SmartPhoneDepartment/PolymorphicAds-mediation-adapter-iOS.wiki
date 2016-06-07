@@ -95,6 +95,10 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
 `YES` を`NO`にすることでテストモードを解除可能です。  
 App Storeにリリースする際には、必ずテストモードを解除してください。
 
+####広告の表示
+
+[実装方法を参照してください](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS/wiki/%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95)
+
 ###メインウィンドウ設定
 
 SDKバージョン1.2.0より、アプリのメインウィンドウをあらかじめSDKにセットしておくオプションが追加されました。
