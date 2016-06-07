@@ -8,7 +8,7 @@ PolymorphicAds SDKバージョン1.2.0以降、「動画リワード」の広告
 * (PolymorphicAds)
 * AdColony
 * AppLovin
-* UnityAds
+* Unity Ads
 
 PolymorphicAdsはメディエーション先を自動的に判断し、より効果の高いネットワークの広告を配信します。
 メディエーション先の設定に関して、アプリ側での制御およびPolymorphicAdsの管理画面での操作は必要ありません。
