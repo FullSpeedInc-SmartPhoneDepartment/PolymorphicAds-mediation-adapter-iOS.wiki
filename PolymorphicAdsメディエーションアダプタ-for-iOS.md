@@ -56,7 +56,9 @@ Social.framework
 
 ####各社SDKの取得
 
-すでにSDKをお使いの方は下記のサポートバージョンをご確認ください。サポート範囲のSDKは入れ替える必要はありません。
+すでにSDKをお使いの方は下記のサポートバージョンをご確認ください。
+サポート範囲のSDKは入れ替える必要はありません。
+
 メディエーション先アドネットワークのSDKはそれぞれのダウンロードページまたは以下リポジトリの"adnetwork"にも格納されています。
 
 https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-adapter-iOS
