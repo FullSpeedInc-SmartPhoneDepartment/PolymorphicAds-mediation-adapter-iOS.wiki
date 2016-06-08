@@ -113,7 +113,7 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
 ####メインウィンドウ設定
 
 PolymorphicAds SDKバージョン1.2.0より、アプリのメインウィンドウをあらかじめセットしておくオプションが追加されました。
-ウィンドウの重ね合わせを行っているアプリにおいて、特に動画再生後などにエンドカードの表示や呼び出し元ビューでのdelegateのキャッチがうまくいかないとき、あらかじめこちらのメソッドに呼び出し元のウィンドウオブジェクトをセットおくと解決する場合があります。
+ウィンドウ(UIWindow)の重ね合わせを行っているアプリにおいて、特に動画再生後などにエンドカードの表示や呼び出し元ビューでのdelegateのキャッチがうまくいかないとき、あらかじめこちらのメソッドに呼び出し元のウィンドウオブジェクトをセットおくと解決する場合があります。
 
 ```objective-c
     // AppDelegate.m - didFinishLaunchingWithOptions
