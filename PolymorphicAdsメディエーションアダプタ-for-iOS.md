@@ -7,6 +7,7 @@ PolymorphicAds SDKバージョン1.2.0以降、「動画リワード」の広告
 * AdColony
 * AppLovin
 * Unity Ads
+* Vungle（SDKバージョン2.0.0以降）
 
 PolymorphicAdsはメディエーション先を自動的に判断し、より効果の高いネットワークの広告を配信します。
 メディエーション先の設定に関して、アプリ側での制御およびPolymorphicAdsの管理画面での操作は必要ありません。
@@ -69,7 +70,7 @@ https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-mediation-ad
 * AdColony SDK 2.6.1
 * UnityAds SDK 1.5.6
 * AppLovin SDK 3.3.1
-
+* Vungle SDK 3.2.1
 
 #####プロジェクトへの追加
 
@@ -89,6 +90,7 @@ PolymorphicAdsは以下の手順でも導入できます。
 * AdColony SDK 2.5.0以上
 * UnityAds SDK 1.4.2以上
 * AppLovin SDK 3.3.1以上
+* Vungle SDK 3.2.1以上
 
 ####メディエーションアダプタの導入
 
