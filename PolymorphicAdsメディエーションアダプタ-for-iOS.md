@@ -7,7 +7,7 @@ PolymorphicAds SDKバージョン1.2.0以降、「動画リワード」の広告
 * AdColony
 * AppLovin
 * Unity Ads
-* Vungle
+* Vungle*
 
 ※VungleとのメディエーションはPolymorphicAdsメディエーションアダプタ for iOS バージョン1.1.0以降およびPolymorphicAds iOS SDKバージョン2.0.0以降を導入する必要があります。
 
