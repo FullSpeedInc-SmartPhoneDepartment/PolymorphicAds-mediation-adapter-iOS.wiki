@@ -7,9 +7,18 @@ PolymorphicAds SDKバージョン1.2.0以降、「動画リワード」の広告
 * AdColony
 * AppLovin
 * Unity Ads
-* Vungle*
+* Vungle
 
-※VungleとのメディエーションはPolymorphicAdsメディエーションアダプタ for iOS バージョン1.1.0以降およびPolymorphicAds iOS SDKバージョン2.0.0以降を導入する必要があります。
+各メディエーション先とSDKバージョンとの対応は以下のようになります。
+
+| メディエーション先アドネットワーク | PolymorphicAds iOS SDK | PolymorphicAdsメディエーションアダプタ for iOS |
+|:-----------|:-----------|:-----------|
+| PolymorphicAds | 1.2.0 | 1.0.0 |
+| AdColony | 1.2.0 | 1.0.0 |
+| AppLovin | 1.2.0 | 1.0.0 |
+| Unity Ads | 1.2.0 | 1.0.0 |
+| Vungle | 2.0.0 | 1.1.0 |
+
 
 PolymorphicAdsはメディエーション先を自動的に判断し、より効果の高いネットワークの広告を配信します。
 メディエーション先の設定に関して、アプリ側での制御およびPolymorphicAdsの管理画面での操作は必要ありません。
